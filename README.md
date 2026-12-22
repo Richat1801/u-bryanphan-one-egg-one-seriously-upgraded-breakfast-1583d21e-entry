@@ -1,8 +1,8 @@
 # One Egg, One Seriously Upgraded Breakfast
 
-![make.fun](https://make.fun/badge/u-bryanphan-one-egg-one-seriously-upgraded-breakfast-1583d21e.svg)
-![rank](https://make.fun/badge/Richat1801/u-bryanphan-one-egg-one-seriously-upgraded-breakfast-1583d21e-entry/rank.svg)
-![reward](https://make.fun/badge/Richat1801/u-bryanphan-one-egg-one-seriously-upgraded-breakfast-1583d21e-entry/reward.svg)
+[![make.fun bounty](https://make.fun/badge/u-bryanphan-one-egg-one-seriously-upgraded-breakfast-1583d21e.svg)](https://make.fun/bounty/u-bryanphan-one-egg-one-seriously-upgraded-breakfast-1583d21e)
+[![rank](https://make.fun/badge/u-bryanphan-one-egg-one-seriously-upgraded-breakfast-1583d21e/Richat1801/u-bryanphan-one-egg-one-seriously-upgraded-breakfast-1583d21e-entry/rank.svg)](https://make.fun/bounty/u-bryanphan-one-egg-one-seriously-upgraded-breakfast-1583d21e)
+[![reward](https://make.fun/badge/u-bryanphan-one-egg-one-seriously-upgraded-breakfast-1583d21e/Richat1801/u-bryanphan-one-egg-one-seriously-upgraded-breakfast-1583d21e-entry/reward.svg)](https://make.fun/bounty/u-bryanphan-one-egg-one-seriously-upgraded-breakfast-1583d21e)
 
 Entry for the make.fun bounty
 [u-bryanphan-one-egg-one-seriously-upgraded-breakfast-1583d21e](https://make.fun/bounty/u-bryanphan-one-egg-one-seriously-upgraded-breakfast-1583d21e):
