@@ -5,7 +5,7 @@
 ![reward](https://make.fun/badge/Richat1801/u-bryanphan-one-egg-one-seriously-upgraded-breakfast-1583d21e-entry/reward.svg)
 
 Entry for the make.fun bounty
-[u-bryanphan-one-egg-one-seriously-upgraded-breakfast-1583d21e](https://make.fun/c/u-bryanphan-one-egg-one-seriously-upgraded-breakfast-1583d21e):
+[u-bryanphan-one-egg-one-seriously-upgraded-breakfast-1583d21e](https://make.fun/bounty/u-bryanphan-one-egg-one-seriously-upgraded-breakfast-1583d21e):
 upgrade one plain egg into an unforgettable quick breakfast with one smart
 addition or trick, in at most 180 characters of plain text.
 
